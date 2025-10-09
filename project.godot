@@ -19,3 +19,7 @@ config/icon="uid://cmbfe2j2m0a2w"
 
 window/stretch/mode="viewport"
 window/stretch/scale_mode="integer"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
