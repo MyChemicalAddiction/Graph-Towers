@@ -1,0 +1,21 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Graph Towers"
+run/main_scene="uid://c7vu3hmiutep5"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="uid://cmbfe2j2m0a2w"
+
+[display]
+
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
