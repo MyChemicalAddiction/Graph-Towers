@@ -1,6 +1,9 @@
-[gd_scene load_steps=2 format=4 uid="uid://c7vu3hmiutep5"]
+[gd_scene load_steps=5 format=4 uid="uid://c7vu3hmiutep5"]
 
 [ext_resource type="TileSet" uid="uid://cu41qhwrouyui" path="res://Resources/tilesets/main_tileset.tres" id="1_jjgbg"]
+[ext_resource type="Texture2D" uid="uid://bi2lfqinfm0yf" path="res://Assets/Visual/Linear_PixelArt_Front.png" id="2_jjvhh"]
+[ext_resource type="Texture2D" uid="uid://76mn0qn0otn2" path="res://Assets/Visual/LiniarTrajectory.png" id="3_kry3j"]
+[ext_resource type="Texture2D" uid="uid://foom6bta3f4f" path="res://Assets/Visual/Linear_PixelArt.png" id="4_21xkr"]
 
 [node name="Main" type="Node2D"]
 
@@ -11,5 +14,24 @@ tile_map_data = PackedByteArray("AAD//wAAAAACAAAAAAD+/wAAAAACAAAAAAD+/wEAAAACAAA
 tile_set = ExtResource("1_jjgbg")
 
 [node name="Layer 2" type="TileMapLayer" parent="Tilemap"]
-tile_map_data = PackedByteArray("AAD+/wAAAAAGAAAAAAD//wEAAAAGAAAAAAD+////AAAGAAAAAAAAAAEAAAAGAAAAAAAAAAAAAAAGAAAAAAABAAQAAAAEAAAAAAA=")
+tile_map_data = PackedByteArray("AAD+/wAAAAAGAAAAAAD//wEAAAAGAAAAAAD+////AAAGAAAAAAAAAAEAAAAGAAAAAAAAAAAAAAAGAAAAAAAAAP3/AAAEAAAAAAA=")
 tile_set = ExtResource("1_jjgbg")
+
+[node name="LinearPixelArtFront" type="Sprite2D" parent="."]
+position = Vector2(-52, -41)
+texture = ExtResource("2_jjvhh")
+
+[node name="LiniarTrajectory" type="Sprite2D" parent="."]
+position = Vector2(-16, -24)
+texture = ExtResource("3_kry3j")
+
+[node name="LiniarTrajectory2" type="Sprite2D" parent="."]
+position = Vector2(-60, 33)
+texture = ExtResource("3_kry3j")
+
+[node name="LinearPixelArt" type="Sprite2D" parent="."]
+position = Vector2(-36, 47)
+texture = ExtResource("4_21xkr")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2.98, 2.98)
