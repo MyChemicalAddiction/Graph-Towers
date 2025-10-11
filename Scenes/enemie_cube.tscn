@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://dpoasqclj3q53"]
+
+[ext_resource type="Texture2D" uid="uid://b76jg0m8f12pd" path="res://Assets/Visual/Enemies/32x32Cube.png" id="1_d0xuc"]
+[ext_resource type="Script" uid="uid://c3r6ullb4qp6s" path="res://Scripts/enemie_cube.gd" id="1_o0v3a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0xuc"]
+size = Vector2(15, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o0v3a"]
+size = Vector2(15, 16)
+
+[node name="PathFollow2D" type="PathFollow2D"]
+script = ExtResource("1_o0v3a")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_d0xuc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_d0xuc")
+
+[node name="Hitbox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_o0v3a")
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

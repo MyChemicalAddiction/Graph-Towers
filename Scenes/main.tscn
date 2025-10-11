@@ -1,9 +1,16 @@
-[gd_scene load_steps=5 format=4 uid="uid://c7vu3hmiutep5"]
+[gd_scene load_steps=7 format=4 uid="uid://c7vu3hmiutep5"]
 
 [ext_resource type="TileSet" uid="uid://cu41qhwrouyui" path="res://Resources/tilesets/main_tileset.tres" id="1_jjgbg"]
-[ext_resource type="Texture2D" uid="uid://bi2lfqinfm0yf" path="res://Assets/Visual/Linear_PixelArt_Front.png" id="2_jjvhh"]
-[ext_resource type="Texture2D" uid="uid://76mn0qn0otn2" path="res://Assets/Visual/LiniarTrajectory.png" id="3_kry3j"]
-[ext_resource type="Texture2D" uid="uid://foom6bta3f4f" path="res://Assets/Visual/Linear_PixelArt.png" id="4_21xkr"]
+[ext_resource type="Texture2D" uid="uid://bi2lfqinfm0yf" path="res://Assets/Visual/Towers/Linear_PixelArt_Front.png" id="2_jjvhh"]
+[ext_resource type="Texture2D" uid="uid://76mn0qn0otn2" path="res://Assets/Visual/Towers/LiniarTrajectory.png" id="3_kry3j"]
+[ext_resource type="Texture2D" uid="uid://foom6bta3f4f" path="res://Assets/Visual/Towers/Linear_PixelArt.png" id="4_21xkr"]
+[ext_resource type="PackedScene" uid="uid://dpoasqclj3q53" path="res://Scenes/enemie_cube.tscn" id="5_kry3j"]
+
+[sub_resource type="Curve2D" id="Curve2D_jjvhh"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 52, 27, 0, 0, 0, 0, 17, 6, 0, 0, 0, 0, 35, -3, 0, 0, 0, 0, -15, -25, 0, 0, 0, 0, -61, 0, 0, 0, 0, 0, -49, 10, 0, 0, 0, 0, -64, 15, 0, 0, 0, 0, -48, 23, 0, 0, 0, 0, -83, 40)
+}
+point_count = 9
 
 [node name="Main" type="Node2D"]
 
@@ -14,6 +21,7 @@ tile_map_data = PackedByteArray("AAD//wAAAAACAAAAAAD+/wAAAAACAAAAAAD+/wEAAAACAAA
 tile_set = ExtResource("1_jjgbg")
 
 [node name="Layer 2" type="TileMapLayer" parent="Tilemap"]
+z_index = 1
 tile_map_data = PackedByteArray("AAD+/wAAAAAGAAAAAAD//wEAAAAGAAAAAAD+////AAAGAAAAAAAAAAEAAAAGAAAAAAAAAAAAAAAGAAAAAAAAAP3/AAAEAAAAAAA=")
 tile_set = ExtResource("1_jjgbg")
 
@@ -35,3 +43,10 @@ texture = ExtResource("4_21xkr")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 zoom = Vector2(2.98, 2.98)
+
+[node name="Path2D" type="Path2D" parent="."]
+curve = SubResource("Curve2D_jjvhh")
+
+[node name="PathFollow2D" parent="Path2D" instance=ExtResource("5_kry3j")]
+position = Vector2(52, 27)
+rotation = -2.6011732
