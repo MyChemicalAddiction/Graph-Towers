@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bi2lfqinfm0yf"
-path="res://.godot/imported/Linear_PixelArt_Front.png-ef8bb82073bc1cb79cf57f606c04d5a3.ctex"
+path="res://.godot/imported/Linear_PixelArt_Front.png-36a39dd7cccd69179522f7bc5a017441.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Visual/Linear_PixelArt_Front.png"
-dest_files=["res://.godot/imported/Linear_PixelArt_Front.png-ef8bb82073bc1cb79cf57f606c04d5a3.ctex"]
+source_file="res://Assets/Visual/Towers/Linear_PixelArt_Front.png"
+dest_files=["res://.godot/imported/Linear_PixelArt_Front.png-36a39dd7cccd69179522f7bc5a017441.ctex"]
 
 [params]
 
