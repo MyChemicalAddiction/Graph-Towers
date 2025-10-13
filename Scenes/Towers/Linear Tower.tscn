@@ -1,0 +1,44 @@
+[gd_scene load_steps=8 format=3 uid="uid://n3g6cbcweppo"]
+
+[ext_resource type="Texture2D" uid="uid://foom6bta3f4f" path="res://Assets/Visual/Towers/Linear_PixelArt_left.png" id="1_dhbda"]
+[ext_resource type="Texture2D" uid="uid://dbwxqrypn36y4" path="res://Assets/Visual/Towers/Linear_PixelArt_right.png" id="2_pj6qm"]
+[ext_resource type="Texture2D" uid="uid://bi2lfqinfm0yf" path="res://Assets/Visual/Towers/Linear_PixelArt_Front.png" id="3_alqi6"]
+[ext_resource type="Texture2D" uid="uid://cnd5gg4hc8bja" path="res://Assets/Visual/Towers/Linear_PixelArt_Front_left.png" id="4_3itlj"]
+[ext_resource type="Script" uid="uid://bsp8s4c03w62d" path="res://Scripts/Classes/IsometricLine.gd" id="5_pj6qm"]
+[ext_resource type="Script" uid="uid://dga6lcquwdvpj" path="res://Scripts/Functionality/AnimatedSpriteFrameListener.gd" id="6_alqi6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yuhl5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dhbda")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_pj6qm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_alqi6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3itlj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="LinearTower" type="Node2D"]
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_yuhl5")
+frame = 2
+frame_progress = 0.59450907
+
+[node name="IsometricLine" type="Node2D" parent="."]
+position = Vector2(10, -9)
+script = ExtResource("5_pj6qm")
+color = Color(0.5479437, 0.22356164, 0.18625781, 0.91764706)
+metadata/_custom_type_script = "uid://bsp8s4c03w62d"
+
+[node name="AnimatedSpriteFrameListener" type="Node2D" parent="IsometricLine"]
+script = ExtResource("6_alqi6")

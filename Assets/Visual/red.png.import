@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://foom6bta3f4f"
-path="res://.godot/imported/Linear_PixelArt.png-5e9a6adc5ad76dfa0eea651014d2287e.ctex"
+uid="uid://ic80xhgygctp"
+path="res://.godot/imported/red.png-57921e51b892f95722063761f28a50cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Visual/Towers/Linear_PixelArt.png"
-dest_files=["res://.godot/imported/Linear_PixelArt.png-5e9a6adc5ad76dfa0eea651014d2287e.ctex"]
+source_file="res://Assets/Visual/red.png"
+dest_files=["res://.godot/imported/red.png-57921e51b892f95722063761f28a50cd.ctex"]
 
 [params]
 
